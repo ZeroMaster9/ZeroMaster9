@@ -1,5 +1,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ZeroMaster9&label=Profile%20views&color=0e75b6&style=flat)
 
+Developer focused on machine learning and computer vision. I build projects end to end, from training the model to shipping it as a working web app: mainly Python with TensorFlow, PyTorch and OpenCV, plus Node.js and PostgreSQL on the backend. Currently studying cloud computing, and open to freelance and junior developer roles.
+
 ## 🛠️ Skills
 
 **Languages**<br>
