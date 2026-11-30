@@ -1,7 +1,3 @@
-# 👋 Hi, I'm Ahmed
-
-I build machine learning and computer vision projects in Python, plus some web, game and embedded work.
-
 ![Profile views](https://komarev.com/ghpvc/?username=ZeroMaster9&label=Profile%20views&color=0e75b6&style=flat)
 
 ## 🛠️ Skills
