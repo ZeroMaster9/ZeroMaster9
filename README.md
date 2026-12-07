@@ -46,7 +46,8 @@ Developer focused on machine learning and computer vision. I build projects end 
 - 🎯 [Object-Detection](https://github.com/ZeroMaster9/Object-Detection): detects objects with a pretrained Mask R-CNN, cuts each one out and removes the background.
 - 🎮 [AI-Agent-For-BattleCity](https://github.com/ZeroMaster9/AI-Agent-For-BattleCity): a Pygame version of Battle City with an AI agent that plays it.
 - 📰 [Fake-News-Detection](https://github.com/ZeroMaster9/Fake-News-Detection): classifies news articles as real or fake with a BERT model in PyTorch (coursework).
-- 🚗 [Car-Dealer-Website](https://github.com/ZeroMaster9/Car-Dealer-Website): a dealership site for MG models in Egypt with browsing, comparison, pricing and visit reservations, in plain HTML, CSS and JavaScript.
+- 🏨 [Epsilon_ai](https://github.com/ZeroMaster9/Epsilon_ai): predicts hotel booking cancellations with a gradient-boosting model (ROC-AUC 0.884) and serves it in a Streamlit app. [Live app](https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/)
+- 🚗 [Car-Dealer-Website](https://github.com/ZeroMaster9/Car-Dealer-Website): a dealership site for MG models in Egypt with browsing, comparison, pricing and visit reservations, in plain HTML, CSS and JavaScript. [Live site](https://zeromaster9.github.io/Car-Dealer-Website/)
 
 ## 📊 GitHub stats
 
