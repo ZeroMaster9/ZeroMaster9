@@ -7,9 +7,6 @@ Developer focused on machine learning and computer vision. I build projects end 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
@@ -48,12 +45,3 @@ Developer focused on machine learning and computer vision. I build projects end 
 - 📰 [Fake-News-Detection](https://github.com/ZeroMaster9/Fake-News-Detection): classifies news articles as real or fake with a BERT model in PyTorch (coursework).
 - 🏨 [Epsilon_ai](https://github.com/ZeroMaster9/Epsilon_ai): predicts hotel booking cancellations with a gradient-boosting model (ROC-AUC 0.884) and serves it in a Streamlit app. [Live app](https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/)
 - 🚗 [Car-Dealer-Website](https://github.com/ZeroMaster9/Car-Dealer-Website): a dealership site for MG models in Egypt with browsing, comparison, pricing and visit reservations, in plain HTML, CSS and JavaScript. [Live site](https://zeromaster9.github.io/Car-Dealer-Website/)
-
-## 📊 GitHub stats
-
-<p>
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ZeroMaster9&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeroMaster9&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-More repositories are on my [profile](https://github.com/ZeroMaster9?tab=repositories).
