@@ -2,6 +2,8 @@
 
 I build machine learning projects end to end: get the data, train the model, then ship it as an app you can open and use. Python with TensorFlow, PyTorch and OpenCV, and Node.js with PostgreSQL when a project needs a backend. Currently studying cloud computing, and open to freelance and junior developer work.
 
+🔗[Portfolio](https://ahmedramie.vercel.app/)
+
 ## What I have built
 
 **[Egyptian used car market](https://github.com/ZeroMaster9/Egyptian-Used-Car-Market)**
