@@ -1,6 +1,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ZeroMaster9&label=Profile%20views&color=0e75b6&style=flat)
 
-I build machine learning projects end to end: get the data, train the model, then ship it as an app you can open and use. Python with TensorFlow, PyTorch and OpenCV, and Node.js with PostgreSQL when a project needs a backend. Currently studying cloud computing, and open to freelance and junior developer work.
+I build machine learning projects end to end: get the data, train the model, then ship it as an app you can open and use. Python with TensorFlow, PyTorch and OpenCV, and Node.js with PostgreSQL when a project needs a backend. I also build cloud apps and backend systems with Node.js, PostgreSQL, AWS Lambda and Vercel., and open to freelance and junior developer work.
 
 🔗[Portfolio](https://ahmedramie.vercel.app/)
 
@@ -15,7 +15,7 @@ Face detection and recognition in OpenCV, built as an attendance system: it reco
 **[Fake news detection](https://github.com/ZeroMaster9/Fake-News-Detection)** · [live demo](https://fake-news-detection-najplrxhmvfmttbvcpunzo.streamlit.app/)
 A BERT model in PyTorch that reads a news article and says whether it looks real or fake.
 
-**[Hotel booking cancellations](https://github.com/ZeroMaster9/Epsilon_ai)** · [live demo](https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/)
+**[Hotel booking cancellations](https://github.com/ZeroMaster9/Hotel-Booking-Cancellation-Prediction)** · [live demo](https://epsilonai-5nm2undfgkmraqxk9vrous.streamlit.app/)
 Gradient boosting that predicts whether a hotel booking will be cancelled, ROC-AUC 0.884, served in a Streamlit app.
 
 ## Tools
