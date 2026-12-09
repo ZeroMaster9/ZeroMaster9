@@ -1,6 +1,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ZeroMaster9&label=Profile%20views&color=0e75b6&style=flat)
 
-I build machine learning projects end to end: get the data, train the model, then ship it as an app you can open and use. Python with TensorFlow, PyTorch and OpenCV, and Node.js with PostgreSQL when a project needs a backend. I also build cloud apps and backend systems with Node.js, PostgreSQL, AWS Lambda and Vercel., and open to freelance and junior developer work.
+I build machine learning projects end to end: get the data, train the model, then ship it as an app you can open and use. Python with TensorFlow, PyTorch and OpenCV, and Node.js with PostgreSQL when a project needs a backend. I also build cloud apps and backend systems with Node.js, PostgreSQL, AWS Lambda and Vercel. I am open to freelance and junior developer work.
 
 🔗[Portfolio](https://ahmedramie.vercel.app/)
 
